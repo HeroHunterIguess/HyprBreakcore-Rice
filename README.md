@@ -6,6 +6,8 @@ Since EndeavourOS is Arch based, this should also all work on Arch, however I ca
 I think this repo is missing some stuff, and other things may only work on my computer, or require other setup. 
 This does not include my GTK-3 theme.
 
+The Hyprland config will become outdated after Hyprland v0.57, since I am no longer actively using this rice I will not be updating to the new Lua config. 
+
 You can see an example image of how this rice might look below:  
 ![A showcase of some rice elements.](images/showcase.png)
 
